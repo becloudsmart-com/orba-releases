@@ -37,7 +37,7 @@ Permissions are optional and requested only for the features you enable:
 Because Orba stores your data locally on your device, you remain in complete control at all times. You can delete individual items inside the app or remove all local app data at any time via **Android Settings → Apps → Orba → Clear storage** or by uninstalling the app.
 
 ## 6. Children's Privacy
-Orba is intended for adults and general utility users (18+) and is not directed to children.
+Orba is intended for users aged 13 and older and is not directed to children under 13.
 
 ## 7. Contact
 If you have questions about this Privacy Policy or Orba's privacy practices, contact:  
