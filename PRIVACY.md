@@ -3,7 +3,7 @@
 **Effective Date:** 2026-12-01  
 **Publisher:** Becloudsmart Pty Ltd  
 **Contact:** developer@becloudsmart.com  
-**Package ID:** \io.orba.app\ (Android) / \io.orba.ios\ (iOS)
+**Package ID:** `io.orba.app` (Android) / `io.orba.ios` (iOS)
 
 Orba is built on a local-first privacy architecture. Your prompts, local AI inference, encrypted vault records, security audit results, and network filtering rules stay on your device under your control.
 
